@@ -1,7 +1,10 @@
+-- mini插件集成了很多功能
 vim.pack.add({
     { src = "https://github.com/nvim-mini/mini.nvim" },
 })
 
+
+-- 简易的文件管理
 require("mini.files").setup({
     windows = {
         preview = true,
@@ -59,3 +62,29 @@ require("mini.files").setup({
     },
 })
 
+-- 给常用功能加上一些平滑的动效
+-- local animate = require("mini.animate")
+-- animate.setup({
+--     cursor = {
+--         enable = false, -- 不动画光标
+--     },
+--     scroll = {
+--         enable = true,
+--         timing = animate.gen_timing.linear({
+--             duration = 180,
+--             unit = "total",
+--         }),
+--         subscroll = animate.gen_subscroll.equal({
+--             max_output_steps = 100,
+--         }),
+--     },
+--     resize = {
+--         enable = false,
+--     },
+--     open = {
+--         enable = false,
+--     },
+--     close = {
+--         enable = false,
+--     },
+-- })

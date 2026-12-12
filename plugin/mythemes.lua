@@ -2,7 +2,8 @@
 vim.pack.add({
     { src = "https://github.com/folke/tokyonight.nvim" },
     { src = "https://github.com/nyoom-engineering/oxocarbon.nvim"},
-    { src = "https://github.com/catppuccin/nvim", name = "catppuccin" }
+    { src = "https://github.com/catppuccin/nvim", name = "catppuccin" },
+    { src = "https://github.com/Mofiqul/vscode.nvim" },
 })
 
 -- 配置主题(可选)
@@ -29,7 +30,14 @@ require("tokyonight").setup({
     },
 })
 
+require("vscode").setup({
+    style = "dark",
+    transparent = false,
+    italic_comments = true,
+    terminal_colors = true,
+})
+
 
 -- 最后决定启用哪个
 -- 当然也可以用colorscheme命令切换
-vim.cmd.colorscheme("catppuccin-mocha")
+vim.cmd.colorscheme("vscode")
